@@ -7,7 +7,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const probDrawText = document.getElementById('probDraw');
 
     let board = ["", "", "", "", "", "", "", "", ""];
-    let currentPlayer = "X"; // Tú eres X
+    let currentPlayer = "X"; 
     let gameActive = true;
 
     const winConditions = [
@@ -16,7 +16,7 @@ document.addEventListener("DOMContentLoaded", () => {
         [0, 4, 8], [2, 4, 6]
     ];
 
-    // --- Lógica de Interacción ---
+   
     function handleCellClick(e) {
         const index = parseInt(e.target.getAttribute('data-index'));
 
@@ -26,7 +26,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
         if (gameActive) {
             statusText.innerText = "Computadora pensando...";
-            setTimeout(computerMove, 600); // Pequeña pausa para que parezca natural
+            setTimeout(computerMove, 600); 
         }
     }
 
@@ -54,7 +54,7 @@ document.addEventListener("DOMContentLoaded", () => {
         calculateLiveStats();
     }
 
-    // --- Inteligencia Artificial (Minimax) ---
+    
     function computerMove() {
         if (!gameActive) return;
 
@@ -105,7 +105,7 @@ document.addEventListener("DOMContentLoaded", () => {
         }
     }
 
-    // --- Cálculo de Probabilidades (Simulación) ---
+   
     function calculateLiveStats() {
         let results = { X: 0, O: 0, Draw: 0, Total: 0 };
 
@@ -157,5 +157,5 @@ document.addEventListener("DOMContentLoaded", () => {
     cells.forEach(cell => cell.addEventListener('click', handleCellClick));
     resetBtn.addEventListener('click', resetGame);
 
-    calculateLiveStats(); // Cálculo inicial
+    calculateLiveStats(); 
 });
