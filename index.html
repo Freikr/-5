@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>3 en raya</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <div class="container">
+            <h1>3 en raya</h1>
+            
+            <div class="stats">
+                <div class="stat-box">Victora X: <span id="probX">33%</span></div>
+                <div class="stat-box">Victora O: <span id="probO">34%</span></div>
+                <div class="stat-box">Empate: <span id="probDraw">33%</span></div>
+
+            </div>
+
+            <div class="board" id="board">
+                <div class="cell" data-index="0"></div>
+                <div class="cell" data-index="1"></div>
+                <div class="cell" data-index="2"></div>
+                <div class="cell" data-index="3"></div>
+                <div class="cell" data-index="4"></div>
+                <div class="cell" data-index="5"></div>
+                <div class="cell" data-index="6"></div>
+                <div class="cell" data-index="7"></div>
+                <div class="cell" data-index="8"></div>
+            </div>
+
+            <h2 id="status">Turno de X</h2>
+            <button id="resetBtn">Reiniciar Partida</button>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>
